@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "react-native-flask-demo-ts",
+    "slug": "react-native-flask-demo-ts",
+    "sdkVersion": "54.0.0",
+    "jsEngine": "jsc",
+    "android": {
+      "permissions": []
+    }
+  }
+}
